@@ -242,6 +242,7 @@ void AnalysisBase::standard_output() {
   for (const auto & label: ordered_labels(gen_hists)) {
     const auto & obj = gen_hists[label];
     ostr << "# diff_gen_hist:" << label << " [binlo binmid binhi d/dbinvar err]" << endl;
+    ostr << "# ecol = 5" << endl;
     obj.write_norm(ostr, norm);
     ostr << endl << endl;
   }
