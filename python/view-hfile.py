@@ -44,7 +44,7 @@ def main():
     parser = argparse.ArgumentParser(description='Plot histograms from hfile(s)')
     # add argument that gives any number of filenames to plot
     parser.add_argument('filenames', metavar='filename', type=str, nargs='+',
-                        help='hfile(s) to plot; by default the label will be the :filename", ' \
+                        help='hfile(s) to plot; by default the label will be the filename, ' \
                         'but you can add a label by using "filename:label=SomeLabel", where SomeLabel should not contain semi-colons')
     parser.add_argument("--logy", metavar="regexp", type=str, default = "", 
                         help="use log scale for anything that matches the regexp")

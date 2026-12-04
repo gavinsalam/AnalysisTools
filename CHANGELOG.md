@@ -36,7 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   schemes (e.g. when using a single overestimate weight but a
   normalisation that takes into account that many event generation
   attempts were unsuccessful).
-
+- gen_hists now outputted with an ecol line
 
 
 ## [1.1.0] updates on 2023-01-31
